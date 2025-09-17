@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperMarket-MAJO</title>
+</head>
+<body bgcolor="violet">
+
+    <table width="100%" height="200">
+        <tr> 
+            <td width="30%">
+                <center>
+                    <img src="imagenes/logix.jpg" width="150px" alt="Logo del Market">
+                </center>
+            </td>
+            <td> 
+                <center>
+                    <h3><font color="red">SUPERMERCADO</font></h3>
+                    <h1><font color="blue">MAJO</font></h1>
+                    <h2><font color="green">Frescura y calidad a tu alcance</font></h2>
+                </center>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%">
+        <tr bgcolor="aquamarine" height="30">
+            <td width="30%">
+                <font size="6px" color="purple"><center>Nosotros</center></font>
+            </td>
+            <td width="40%">
+                <font size="6px" color="purple"><center>Servicios</center></font>
+            </td>
+            <td width="30%">
+                <font size="6px" color="purple"><center>Productos</center></font>
+            </td>
+        </tr>   
+    </table>
+
+    <table width="100%">
+        <tr height="400">
+            <td width="30%">
+                <marquee behavior="alternate">
+                    <h1><font color="yellow">¡OFERTAS DEL DÍA!</font></h1>
+                </marquee>
+            </td>
+            <td width="70%">
+                <center>
+                    <form>
+                        <label>Escoge un producto</label>
+                        <br>
+                        <select name="producto" id="producto">
+                            <option value="frutas">Frutas</option>
+                            <option value="verduras">Verduras</option>
+                            <option value="carnes">Carnes</option>
+                            <option value="lacteos">Lácteos</option>
+                            <option value="bebidas">Bebidas</option>
+                        </select>
+                        <input type="submit" value="Buscar">    
+                    </form>
+                </center>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%">
+        <tr>
+            <td width="100%">
+                <form>
+                    <fieldset>
+                        <legend>INGRESA TUS DATOS</legend>
+                        <label for="name">Nombre</label><br>
+                        <input type="text" id="name" name="name"><br>
+                        
+                        <label for="email">Correo</label><br>
+                        <input type="text" id="email" name="email"><br>
+                        
+                        <label for="pass">Contraseña</label><br>
+                        <input type="password" id="pass" name="pass"><br>
+                        
+                        <label for="naci">Fecha de Nacimiento</label><br>
+                        <input type="date" id="naci" name="naci"><br>
+                        
+                        <label for="cv">Sube tu receta favorita</label><br>
+                        <input type="file" id="cv" name="cv"><br>
+                        
+                        <label>Comentario</label><br>
+                        <textarea name="comentario" id="comentario" cols="40" rows="5"></textarea><br>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Elige tu pedido</legend>
+                        <input type="radio" id="domicilio" name="pedido">
+                        <label for="domicilio">Entrega a domicilio</label><br>
+                        
+                        <input type="radio" id="tienda" name="pedido">
+                        <label for="tienda">Recojo en tienda</label><br>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Elige tipo de pago</legend>
+                        <select name="pago" id="pago">
+                            <option value="contado">Contado</option>
+                            <option value="credito">Tarjeta de crédito</option>
+                            <option value="yape">Yape/Plin</option>
+                        </select><br>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Satisfacción con el servicio</legend>
+                        <input type="checkbox" id="bueno">
+                        <label for="bueno">Excelente</label><br>
+                        
+                        <input type="checkbox" id="regular">
+                        <label for="regular">Regular</label><br>
+                        
+                        <input type="checkbox" id="malo">
+                        <label for="malo">Malo</label><br>
+                    </fieldset>
+
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Borrar">
+                </form>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
